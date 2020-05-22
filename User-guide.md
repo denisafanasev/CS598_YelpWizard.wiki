@@ -18,7 +18,7 @@ The application has a web-based interface with 4 pages and simple navigation. Th
 3) Evaluation area: here a user could evaluate data
 
 
-Topic page
+# Topic page
 The "Topic" page looks like on the screen:
 
 
@@ -31,7 +31,7 @@ Parameters:
 
 By clicking of any word in the evaluation area a user could make a choose of topic for further analysis. In the navigation area a user could observe how much cuisines and restaurants correspond to this topic and go to other pages.
 
-Cuisines page
+# Cuisines page
 
 The "Cuisines" page looks like on the screen:
 
@@ -49,7 +49,7 @@ Parameters:
 
 By clicking of any cuisine in the evaluation area a user could make a choose of cuisine for further analysis. In the navigation area a user could observe how much restaurants correspond to this topic and cuisine and go to other pages.
 
-Restaurants page
+# Restaurants page
 The "Restaurants" page looks like on the screen:
 
 
@@ -61,19 +61,19 @@ Here is a list of all restaurants in the database which has a dominant topic whi
 
 User could back to any previous pages and change your chose of topic and cuisine.
 
-Data manager
+# Data manager
 
-The "Data maanger" page looks like on the screen:
+The "Data manager" page looks like on the screen:
 
 
-User could find this page by "Data management" link at the top right corner of any pages.
+User could find this page by "Data management" link in the top right corner of any pages.
 On this page there are:
     • Dataset file uploader form - a user could upload .json file with new subset of "yelp_academic_dataset_review.json" file
     • A list of uploaded datasets - by clicking on the name of dataset a user could choose a dataset and set it to process by clicking on a "Change dataset" button.
-Disclaimers and limitations
-In the development process I based on the following assumptions:
 
-    • The application is optimized for desktop view, not mobile or any other small display;
-    • All users operate the same datasets;
-    • There is no format control for uploaded datasets, there is an assumption it's a subset of "yelp_academic_dataset_review.json";
-    • There is no function to delete dataset, it's out of scope the task.
+# Disclaimers and limitations
+In the development process I based on the following assumptions:
+* The application is optimized for desktop view, not mobile or any other small display;
+* All users operate the same datasets;
+* There is no format control for uploaded datasets, there is an assumption it's a subset of "yelp_academic_dataset_review.json";
+* There is no function to delete dataset, it's out of scope the task.
