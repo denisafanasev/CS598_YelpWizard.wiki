@@ -8,7 +8,8 @@ The main user's scenario is the following:
 Also, a user could upload their own subset of reviews (for example, upload only reviews only with 5 starts) and make an evaluation based on this dataset. 
 
 The dataset should be a subset of "yelp_academic_dataset_review.json" - pls use the same format, structure and business IDs as in the original dataset. Or just play with uploaded ones :)
-Interface description
+
+# Interface description
 The application has a web-based interface with 4 pages and simple navigation. The first page is a "Topic" page with is an access point to the application and a start of customer journey. The general interface organized as 3 areas:
 
 
